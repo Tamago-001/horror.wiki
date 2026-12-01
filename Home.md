@@ -57,3 +57,4 @@
 * **GitHub リポジトリ**: https://github.com/Tamago-001/horror
 * **攻略ガイド（README.md）**: https://github.com/Tamago-001/horror/blob/main/README.md
 * **ゲーム本体コード（index.html）**: https://github.com/Tamago-001/horror/blob/main/index.html
+* **ゲームページ**: https://tamago-001.github.io/horror/
